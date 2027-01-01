@@ -40,18 +40,6 @@ I'm an Honors student and senior at Coker University pursuing a BS in Data Analy
 
 ---
 
-## Activity & Profile Insights
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=walji123&label=Profile%20Views&color=ff007f&style=flat-square" alt="Walji's Profile Views" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=walji123&theme=radical&hide_border=true" alt="Walji's GitHub Streak" />
-</div>
-
 ---
 ## Let's Connect
 
